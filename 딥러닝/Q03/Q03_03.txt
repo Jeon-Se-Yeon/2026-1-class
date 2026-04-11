@@ -1,0 +1,2 @@
+# Write your answer below.
+superscript [1]은 layer가 몇 번째 layer인지, subscript 2는 layer에서 몇번 째 node인지를 나타낸다.

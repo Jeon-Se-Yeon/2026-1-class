@@ -1,0 +1,2 @@
+# Write your answer below.
+비선형적이기 때문이다. activation function이 선형적이라면 결국 최종적으로 계산했을 때 하나의 단층 신경망과 수학적으로 동일한 결과가 나온다. 이를 해결하기 위해서 비선형성을 추가하기 위해 해당 activation function을 사용한다.

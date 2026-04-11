@@ -1,0 +1,25 @@
+DATA:
+  - Which dataset: Spiral
+  - Ratio of training to test data: 50%
+  - Noise: 0
+  - Batch size: 10
+
+Features:
+  - X1
+  - X2
+
+Hyperparameters:
+  - Activation: ReLu
+  - Epoch: 253
+  - Number of Hidden Layers: 6
+  - Number of Neurons in the Hidden Layer 1: 5
+  - Number of Neurons in the Hidden Layer 2: 7
+  - Number of Neurons in the Hidden Layer 3: 8
+  - Number of Neurons in the Hidden Layer 4: 8
+  - Number of Neurons in the Hidden Layer 5: 7
+  - Number of Neurons in the Hidden Layer 6: 5
+  - ...
+
+Loss:
+  - Training Loss: 0.018
+  - Test Loss: 0.000

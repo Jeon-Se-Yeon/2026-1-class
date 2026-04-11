@@ -1,0 +1,2 @@
+# Write your answer below.
+subscript 1,2에서 앞의 숫자 1은 목적지 layer에서의 node number(To node number), 2는 출발하는 layer에서의 node number(From node number)이고 superscript [2]는 목적지 layer의 번호이다(destination layer number)

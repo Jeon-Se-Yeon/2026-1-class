@@ -1,0 +1,7 @@
+# Write your answer below.
+y hat은 prediction을 완료한 값,
+g는 activation function,
+z는 bias까지 합친 wieghted sum,
+W는 weight값의 matrix
+X는 이전 노드들에서 나온 결과값들의 matrix(입력값들의 matrix)
+b는 bias이다
